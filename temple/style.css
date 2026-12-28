@@ -1,0 +1,129 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+
+    background: #080604;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    font-family: Georgia, serif;
+}
+
+.container {
+    width: 100%;
+    min-height: 100vh;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    padding: 20px;
+}
+
+.photo-card {
+    position: relative;
+
+    width: 420px;
+    max-width: 95%;
+
+    overflow: hidden;
+
+    border-radius: 20px;
+
+    box-shadow: 0 0 40px rgba(255, 180, 50, 0.4);
+}
+
+.photo-card img {
+    width: 100%;
+    height: auto;
+
+    display: block;
+}
+
+.overlay {
+    position: absolute;
+
+    bottom: 0;
+    left: 0;
+
+    width: 100%;
+
+    padding: 40px 20px 25px;
+
+    text-align: center;
+
+    color: white;
+
+    background: linear-gradient(
+        transparent,
+        rgba(0, 0, 0, 0.9)
+    );
+}
+
+.overlay h1 {
+    font-size: 26px;
+
+    margin-bottom: 8px;
+}
+
+.overlay p {
+    font-size: 16px;
+
+    margin-bottom: 15px;
+}
+
+button {
+    border: none;
+
+    padding: 12px 20px;
+
+    border-radius: 25px;
+
+    background: #d99a28;
+
+    color: white;
+
+    font-size: 15px;
+
+    cursor: pointer;
+
+    transition: 0.3s;
+}
+
+button:hover {
+    transform: scale(1.05);
+
+    background: #f2b83f;
+}
+
+#message {
+    margin-top: 15px;
+
+    color: #ffd66b;
+
+    font-size: 17px;
+}
+
+/* Music Button */
+
+.music-btn {
+    position: fixed;
+
+    bottom: 25px;
+    right: 25px;
+
+    background: #b87818;
+
+    box-shadow: 0 0 15px rgba(255, 190, 60, 0.5);
+}
+
+.music-btn:hover {
+    background: #e0a331;
+}

@@ -1,0 +1,56 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: #000;
+    overflow: hidden;
+    cursor: none;
+    font-family: Arial, sans-serif;
+}
+
+#canvas {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100vw;
+    height: 100vh;
+}
+
+.title {
+    position: fixed;
+    top: 70px;
+    left: 80px;
+    z-index: 10;
+    color: white;
+    pointer-events: none;
+}
+
+.title h1 {
+    font-size: 55px;
+    font-weight: 400;
+    line-height: 1.05;
+}
+
+.title span {
+    color: #e7bd32;
+}
+
+.title p {
+    margin-top: 20px;
+    color: #888;
+    font-size: 18px;
+}
+
+@media (max-width: 600px) {
+    .title {
+        top: 40px;
+        left: 30px;
+    }
+
+    .title h1 {
+        font-size: 38px;
+    }
+}

@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Farmer Support Assistant</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>🌱 AI Farmer Support Assistant</h1>
+    <p>Smart Farming Guidance for Every Farmer</p>
+</header>
+
+<nav>
+    <a href="#home">Home</a>
+    <a href="#register">Farmer Registration</a>
+    <a href="#crops">Crop Information</a>
+    <a href="#assistant">Ask Assistant</a>
+    <a href="#weather">Weather</a>
+    <a href="#schemes">Schemes</a>
+</nav>
+
+<section id="home" class="hero">
+    <h2>Welcome to Smart Farming</h2>
+    <p>Get simple farming information and guidance in one place.</p>
+    <a href="#assistant" class="btn">Get Started</a>
+</section>
+
+<section id="register">
+    <h2>👨‍🌾 Farmer Registration</h2>
+    <input type="text" id="farmerName" placeholder="Enter Farmer Name">
+    <input type="text" id="village" placeholder="Enter Village Name">
+    <input type="text" id="cropName" placeholder="Enter Your Crop">
+    <button onclick="registerFarmer()">Register</button>
+    <p id="registerResult"></p>
+</section>
+
+<section id="crops">
+    <h2>🌾 Crop Information</h2>
+    <select id="cropSelect">
+        <option value="">Select Crop</option>
+        <option value="rice">Rice</option>
+        <option value="wheat">Wheat</option>
+        <option value="cotton">Cotton</option>
+        <option value="maize">Maize</option>
+    </select>
+    <button onclick="showCrop()">Get Information</button>
+    <p id="cropResult"></p>
+</section>
+
+<section id="assistant">
+    <h2>🤖 Farmer Assistant</h2>
+    <p>Ask a farming question:</p>
+    <select id="question">
+        <option value="">Select Question</option>
+        <option value="water">How to manage water?</option>
+        <option value="organic">What is organic farming?</option>
+        <option value="pest">How to manage pests?</option>
+    </select>
+    <button onclick="answerQuestion()">Get Answer</button>
+    <p id="answerResult"></p>
+<h3>Ask AI Farmer Assistant</h3>
+<label>Select Language:</label>
+<select id="aiLanguage">
+    <option value="Telugu">తెలుగు</option>
+    <option value="English">English</option>
+</select>
+<input type="text" id="aiQuestion"
+placeholder="Ask your farming question">
+
+<button onclick="askAI()">Ask AI</button>
+
+<p id="aiAnswer"></p>
+</section>
+
+<section id="weather">
+    <h2>🌦 Weather Guidance</h2>
+    <select id="weatherSelect">
+        <option value="">Select Weather</option>
+        <option value="sunny">Sunny</option>
+        <option value="rainy">Rainy</option>
+        <option value="cloudy">Cloudy</option>
+    </select>
+    <button onclick="showWeather()">Check Guidance</button>
+    <p id="weatherResult"></p>
+</section>
+
+<section id="schemes">
+    <h2>🏛 Government Schemes</h2>
+    <select id="schemeSelect">
+        <option value="">Select Scheme</option>
+        <option value="pmkisan">PM-KISAN</option>
+        <option value="insurance">PM Fasal Bima Yojana</option>
+        <option value="credit">Kisan Credit Card</option>
+    </select>
+    <button onclick="showScheme()">View Details</button>
+    <p id="schemeResult"></p>
+</section>
+
+<footer>
+    <p>© 2026 AI Farmer Support Assistant | Helping Farmers Grow</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
